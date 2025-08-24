@@ -1,0 +1,39 @@
+# Flutter/Dart/Pub related
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+
+# Build outputs
+build/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/ServiceDefinitions.json
+android/.gradle/
+android/app/build/
+
+# IDE specific
+.idea/
+.vscode/
+*.iml
+
+# Misc
+*.log
+*.lock
+*.tmp
+*.swp
+.DS_Store
+
+# Generated files
+coverage/
+gen/
+out/
+
+# Flutter generated plugin symlinks
+.macos/
+.linux/
+.windows/
+
+# Firebase / credentials (if any)
+google-services.json
+GoogleService-Info.plist
